@@ -13,7 +13,7 @@ nodeGroups:
     volumeSize: 30
     #    privateNetworking: true
     ssh:
-      publicKeyName: jdka
+      publicKeyName: kuberneteskey
 
 
 
